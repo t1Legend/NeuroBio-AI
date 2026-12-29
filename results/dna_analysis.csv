@@ -1,0 +1,9 @@
+Metric,Value
+Sequence Length,64
+A Count,15
+T Count,16
+G Count,19
+C Count,14
+GC Percentage,51.56
+AT Percentage,48.44
+Motif Counts,"{'ATG': 4, 'TATA': 0, 'CG': 10}"
